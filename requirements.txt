@@ -1,0 +1,12 @@
+streamlit
+langchain-openai
+langchain-community
+langchain-pinecone
+langchain-classic
+pinecone
+python-dotenv
+tiktoken
+lark
+chromadb
+pandas
+openai
